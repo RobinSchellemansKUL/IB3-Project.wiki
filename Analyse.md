@@ -37,6 +37,7 @@ Nadelen
 - iets duurder
 ### Waarom kiezen voor Raspberry pi zero ? 
 De Raspberry pi zero heeft een ingebouwde sd-cardreader wat het gemakelijk maakt om audio files rechtstreeks op de Pi op te slaan.
+Uiteindelijk hebben we voor deze gekozen.
 ## Audio
 ### DFPlayer Mini MP3 Player
 [Documentatie](https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299)
@@ -98,4 +99,5 @@ De codec is een ideale middenweg tussen de DFPlayer en het implementeren van aud
 
 ### Led driver
 TLC59282DBQR
-
+# Software analyse
+We gebruiken python om dat hier veel support voor is op de raspberry pi en omdat de er voor de codec al libraries voor zijn in python. We gebruiken PyGame om de geluiden zo real time mogelijk af te spelen.

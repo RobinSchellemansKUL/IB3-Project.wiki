@@ -6,7 +6,6 @@ Elke keer dat je een geluid speelt word dit geluid ook geselecteerd.
 Als je dan op de 'write' knop drukt kan je op 1 of meerdere van de 16 knoppen drukken om de tellen te selecteren waar je het geselecteerde geluid wilt laten afspelen.
 Op de tellen waar je het geluid al hebt geshreven is de led opgelicht.
 Als je drukt op een tel waar er al een led brande word het geluid van die tel verwijderd.
-Je kan met de volume draaiknop in de 'write' mode het volume van het huidige geselecteerde geluid veranderen.
 ## playback modus
 Door op de play knop de drukken begint de sequence af te spelen.
 Als je in playback mode zit kan je nog steeds geluiden selecteren maar niet meer writen.

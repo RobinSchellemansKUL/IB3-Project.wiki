@@ -9,7 +9,6 @@ Als je drukt op een tel waar er al een led brande word het geluid van die tel ve
 Je kan met de volume draaiknop in de 'write' mode het volume van het huidige geselecteerde geluid veranderen.
 ## playback modus
 Door op de play knop de drukken begint de sequence af te spelen.
-Er loopt een led door de tellen om te laten zien welke tel momenteel word afgespeeld.
 Als je in playback mode zit kan je nog steeds geluiden selecteren maar niet meer writen.
 Je kan met de volume draaiknop in de 'play' mode het master volume veranderen.
 ## Layer modus

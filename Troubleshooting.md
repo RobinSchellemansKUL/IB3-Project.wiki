@@ -5,3 +5,6 @@ Omdat we niet direct een mini-hdmi kabel hadden moesten we op een andere manier 
 ### Audio delay
 Bij het afspelen van de audio was er een gigantische delay. Toen we begonnen met het project speelde we mp3's af in terminal met behulp van de alsamixer. Deze moest telkens opnieuw opstarten wat voor de delay zorgden. Door in python geluid af te spelen met pygame was deze delay zo goed als weg. 
 
+### LEDs
+De leds waren op de pcb verkeerd gerout. Door het boren en herverbinden van de LEDs hebben we ze in een sunk opstelling kunnen steken in plaats van een Source opstelling wat het eerst was.
+
